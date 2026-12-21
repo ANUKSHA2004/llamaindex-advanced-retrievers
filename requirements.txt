@@ -1,0 +1,8 @@
+
+llama-index
+llama-index-llms-ibm
+llama-index-embeddings-ibm
+ibm-watsonx-ai
+python-dotenv
+jupyter
+ipykernel
